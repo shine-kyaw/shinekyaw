@@ -4,7 +4,7 @@ export const profile = {
   headline: "Exploring how ideas, markets, and technology become real-world projects.",
   intro: "I study how businesses grow, how markets move, and how technology can turn a good question into something useful.",
   email: "shine@astermade.com", location: "Yangon, Myanmar",
-  resumePath: "/resume", // Replace with a direct PDF path later if preferred.
+  resumePath: "./resume/", // Relative path works locally and on GitHub Pages.
 };
 export const navigation = ["About", "Focus", "Projects", "Experience", "Resume", "Contact"];
 export const focusAreas = [

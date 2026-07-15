@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.example.com"),
+  metadataBase: new URL("https://shine-kyaw.github.io/shinekyaw/"),
   title: "Shine Kyaw — Business, Markets & Technology",
   description: "A living portfolio of projects, research, and ideas across business, economics, investing, AI, and technology.",
   alternates: { canonical: "/" },
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     "codex-preview": "development",
   },
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: "/shinekyaw/favicon.svg",
+    shortcut: "/shinekyaw/favicon.svg",
   },
 };
 
