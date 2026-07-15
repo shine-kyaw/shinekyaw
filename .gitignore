@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.vinext/
+out/
+dist/
+.wrangler/
+.sites-runtime/
+.vercel/
+.env*
+*.pem
+.DS_Store
+npm-debug.log*
+next-env.d.ts
