@@ -5,6 +5,7 @@ export const profile = {
   intro: "I study how businesses grow, how markets move, and how technology can turn a good question into something useful.",
   email: "shine@astermade.com", location: "Yangon, Myanmar",
   resumePath: "./resume/", // Relative path works locally and on GitHub Pages.
+  proofStrip: ["MathSprout Developer", "Website-Studio Founder", "2× MUN Honorable Mention"],
 };
 export const navigation = ["About", "Focus", "Projects", "Experience", "Resume", "Contact"];
 export const focusAreas = [
@@ -15,25 +16,26 @@ export const focusAreas = [
   { n:"05", title:"AI & Technology", text:"Using AI, websites, and digital tools thoughtfully to research, create, automate, and execute." },
   { n:"06", title:"Leadership & Communication", text:"MUN, structured debate, writing, presenting ideas, collaborating, and leading with clarity." },
 ];
-export type Project = { name:string; category:string; year:string; status:string; summary:string; opportunity:string; role:string; skills:string[]; };
+export type Project = { name:string; category:string; year:string; status:string; summary:string; opportunity:string; role:string; skills:string[]; links?: {label:string; href:string}[]; };
 export const projects: Project[] = [
   { name:"Aster", category:"Business", year:"2026", status:"In development", summary:"A premium website studio concept built around considered strategy, distinctive design, and clear digital experiences.", opportunity:"Explore how a focused creative service can combine positioning, process, and quality execution.", role:"Concept, brand direction, business planning, web strategy", skills:["Positioning","Web design","Business models"] },
   { name:"Foliyo", category:"Investing", year:"2026", status:"Ongoing", summary:"A stock-market education blog designed to make foundational investing knowledge more accessible.", opportunity:"Translate complex market ideas into useful, approachable writing without losing accuracy.", role:"Research, writing, editorial direction", skills:["Investment research","Writing","Content strategy"] },
-  { name:"Market Research Case Study", category:"Research", year:"[Year]", status:"Placeholder", summary:"A structured analysis of a company, industry, investment idea, or emerging business trend.", opportunity:"Define the question, evaluate credible sources, and build a defensible point of view.", role:"[Add your contribution]", skills:["Source evaluation","Analysis","Synthesis"] },
-  { name:"Business Plan Project", category:"Business", year:"[Year]", status:"Placeholder", summary:"A complete venture concept spanning product design, market analysis, commercial model, team, and risk.", opportunity:"Move from an interesting concept to a coherent, testable plan.", role:"[Add your contribution]", skills:["Planning","Market analysis","Strategy"] },
-  { name:"AI Website Build", category:"Technology", year:"[Year]", status:"Placeholder", summary:"A digital experience created through a deliberate AI-assisted design and development workflow.", opportunity:"Use AI as a thinking and execution tool while maintaining human judgment and quality control.", role:"[Add your contribution]", skills:["AI workflows","Frontend","Visual direction"] },
-  { name:"MUN & Leadership Project", category:"Leadership", year:"[Year]", status:"Placeholder", summary:"A conference, position paper, speech, leadership role, or student-led initiative.", opportunity:"Research a position, communicate it persuasively, and work constructively with others.", role:"[Add your contribution]", skills:["Public speaking","Research","Collaboration"] },
+  { name:"MathSprout", category:"Technology", year:"2026", status:"Ongoing team project", summary:"A math-learning game for young children, developed alongside a team website and market-research report to explore how playful digital experiences can support early mathematics.", opportunity:"Make foundational math practice—such as counting, comparing, subtraction, and progressive levels—feel engaging, understandable, and age-appropriate.", role:"Team project: product concept, research, game and web development", skills:["Math education research","Product design","Web development","Team collaboration"], links:[{label:"Play the game",href:"https://team-06-game-ivory.vercel.app/"},{label:"Team website",href:"https://shine-kyaw.github.io/mathsprout/"},{label:"Market research",href:"https://future-designer-2026.github.io/team-6-mobile-math-games/#overview"}] },
+  { name:"Model United Nations: Research Under Pressure", category:"Leadership", year:"2025–2026", status:"2× Honorable Mention", summary:"A sustained practice in turning policy research into speeches, negotiation, crisis strategy, and collaborative action under time pressure.", opportunity:"Move from a researched position to clear decisions, persuasive communication, and workable coalitions as the room changes.", role:"Delegate, speaker, negotiator, and crisis strategist", skills:["Policy research","Public speaking","Negotiation","Coalition-building","Crisis strategy"] },
 ];
 export const journey = [
   { date:"Present", type:"Independent learning", title:"Building across business, markets & technology", place:"Self-directed", text:"Developing projects that connect research, strategic thinking, communication, and modern digital tools." },
+  { date:"April 2026", type:"Model United Nations", title:"Honorable Mention and highest committee point total", place:"International School Yangon · Fictional Committee", text:"Represented Nick Wilde in a fast-moving Zootopia crisis committee, earning 128 recorded points through 16 speeches, 54 points of information, six directives, and sustained strategic participation." },
+  { date:"April 2025", type:"Model United Nations", title:"Honorable Mention at my debut MYMUN conference", place:"Yangon International School · Human Rights Council", text:"Represented the Kingdom of the Netherlands and received an Honorable Mention while debating digital privacy, national security, discrimination, and LGBTQ+ rights." },
   { date:"[Date]", type:"Education", title:"Add school or academic programme", place:"[Location]", text:"Replace this entry with a concise description of your studies, relevant subjects, and direction." },
   { date:"[Date]", type:"Experience", title:"Add internship or work experience", place:"[Organisation]", text:"Describe the responsibility, what you contributed, and what the experience taught you." },
   { date:"[Date]", type:"Leadership", title:"Add leadership or competition entry", place:"[Organisation]", text:"Include a position, initiative, MUN conference, volunteering role, or meaningful achievement." },
 ];
 export const skills = [
-  { title:"Research & Analysis", current:["Market research","Company analysis","Structured problem-solving","Source evaluation"], developing:["Economic research","Advanced valuation"] },
+  { title:"Research & Analysis", current:["Market research","Company analysis","Policy research","Position analysis","Evidence synthesis","Crisis assessment"], developing:["Economic research","Advanced valuation"] },
   { title:"Business & Finance", current:["Business-model development","Competitive analysis","Investment research","Strategic thinking"], developing:["Financial modelling","Accounting depth"] },
-  { title:"Communication", current:["Writing","Presentations","Public speaking","MUN & debate","Team collaboration"], developing:["Editorial writing","Negotiation"] },
+  { title:"Communication", current:["Writing","Presentations","Public speaking","Persuasive argument","Points of information","Formal writing","Rapid response"], developing:["Editorial writing"] },
+  { title:"Strategy & Leadership", current:["Negotiation","Coalition-building","Crisis strategy","Directive development","Decision-making under pressure"], developing:["Long-term strategic planning"] },
   { title:"Digital & Creative", current:["AI-assisted workflows","Website planning","Prompt development","Content strategy","Visual direction"], developing:["Frontend development","Product design systems"] },
 ];
 export const interests = ["Investing & markets","Business building","Artificial intelligence","Web design","MUN & global affairs","Writing & research","Sports & fitness","Travel & place"];
